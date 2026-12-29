@@ -1,0 +1,16 @@
+name: main-baseline
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Record main push trigger
+        env:
+          HEAD_SHA: ${{ github.sha }}
+          ACTOR: ${{ github.actor }}
+        run: |
+          echo "main-baseline triggered on $HEAD_SHA by $ACTOR"
