@@ -1,0 +1,10 @@
+{
+  "clause": "C05",
+  "args": [
+    "{{x}",
+    "x=hello"
+  ],
+  "stdin": "",
+  "stdout": "",
+  "exit": 1
+}
