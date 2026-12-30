@@ -1,0 +1,8 @@
+{
+  "args": [
+    "x%20y%2fz"
+  ],
+  "stdin": "",
+  "stdout": "x%20y%2fz\n",
+  "exit": 0
+}

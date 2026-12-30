@@ -1,0 +1,10 @@
+{
+  "clause": "C03",
+  "required": true,
+  "cases": [
+    "C03/preserve-valid-percent-triplets",
+    "C03/encode-space-and-utf8",
+    "C03/encode-lone-and-invalid-percent",
+    "C03/preserve-reserved-punctuation"
+  ]
+}

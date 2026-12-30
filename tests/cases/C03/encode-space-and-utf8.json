@@ -1,0 +1,8 @@
+{
+  "args": [
+    "caf \u00e9"
+  ],
+  "stdin": "",
+  "stdout": "caf%20%C3%A9\n",
+  "exit": 0
+}
