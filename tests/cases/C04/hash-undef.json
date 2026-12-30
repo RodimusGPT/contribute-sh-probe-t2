@@ -1,0 +1,9 @@
+{
+  "args": [
+    "{#undef}",
+    "other=1"
+  ],
+  "stdin": "",
+  "stdout": "\n",
+  "exit": 0
+}
