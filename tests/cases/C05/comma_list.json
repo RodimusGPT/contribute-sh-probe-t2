@@ -1,0 +1,10 @@
+{
+  "args": [
+    "{a,b}",
+    "a=hello",
+    "b=world"
+  ],
+  "stdin": "",
+  "stdout": "",
+  "exit": 1
+}
