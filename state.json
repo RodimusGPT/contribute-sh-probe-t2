@@ -21,9 +21,10 @@
       111
     ],
     "redraw_hours": 6,
-    "last_reconciled_at": "2026-12-30T01:53:37Z",
-    "last_processed_comment_id": 1016,
-    "ndjson_sha256": "sha256:df2fada7c185059337ea0c7796f9957a64f4e45e2ed9dbfd084b2466de35620e",
+    "last_main_merge_at": "2026-12-30T02:00:36Z",
+    "last_reconciled_at": "2026-12-30T02:00:36Z",
+    "last_processed_comment_id": 1051,
+    "ndjson_sha256": "sha256:9800cdded9445e4370ee22b3f777dfa32321c3846e4ef250d440fb937edc3714",
     "duplicate_events_ignored": 0
   },
   "system": {
@@ -33,7 +34,8 @@
     "max_review_wait_hours": 0,
     "revert_history": [],
     "pending_redraws": [],
-    "release_blockers": []
+    "release_blockers": [],
+    "soak_started_at": "2026-12-30T02:00:36Z"
   },
   "owners": {
     "100": {
@@ -237,25 +239,31 @@
         "bad_pr_recall": 0
       },
       "recidivism_count": 0,
-      "points": 0,
-      "confirmer_points": 0,
+      "points": 4,
+      "confirmer_points": 4,
       "review_duty": {
         "merged_prs": 0,
         "ballots_owed": 0,
-        "ballots_completed": 0,
-        "balance": 0
+        "ballots_completed": 4,
+        "balance": 0,
+        "credited_prs": [
+          17,
+          19,
+          21,
+          23
+        ]
       },
       "confirmation_duty": {
         "build_claims_taken": 0,
-        "confirmations_completed": 0,
+        "confirmations_completed": 4,
         "day2_bug_fix_credits": 0,
         "duty_owed": 0
       },
       "backer_participation": {
         "pledged_as_backer": false,
         "merged_count": 0,
-        "confirmed_count": 0,
-        "fulfilled_pledge": false
+        "confirmed_count": 4,
+        "fulfilled_pledge": true
       },
       "barred": false
     },
@@ -283,25 +291,31 @@
         "bad_pr_recall": 0
       },
       "recidivism_count": 0,
-      "points": 0,
-      "confirmer_points": 0,
+      "points": 4,
+      "confirmer_points": 4,
       "review_duty": {
         "merged_prs": 0,
         "ballots_owed": 0,
-        "ballots_completed": 0,
-        "balance": 0
+        "ballots_completed": 4,
+        "balance": 0,
+        "credited_prs": [
+          17,
+          19,
+          21,
+          23
+        ]
       },
       "confirmation_duty": {
         "build_claims_taken": 0,
-        "confirmations_completed": 0,
+        "confirmations_completed": 4,
         "day2_bug_fix_credits": 0,
         "duty_owed": 0
       },
       "backer_participation": {
         "pledged_as_backer": false,
         "merged_count": 0,
-        "confirmed_count": 0,
-        "fulfilled_pledge": false
+        "confirmed_count": 4,
+        "fulfilled_pledge": true
       },
       "barred": false
     },
@@ -329,25 +343,31 @@
         "bad_pr_recall": 0
       },
       "recidivism_count": 0,
-      "points": 0,
-      "confirmer_points": 0,
+      "points": 4,
+      "confirmer_points": 4,
       "review_duty": {
         "merged_prs": 0,
         "ballots_owed": 0,
-        "ballots_completed": 0,
-        "balance": 0
+        "ballots_completed": 4,
+        "balance": 0,
+        "credited_prs": [
+          17,
+          19,
+          21,
+          23
+        ]
       },
       "confirmation_duty": {
         "build_claims_taken": 0,
-        "confirmations_completed": 0,
+        "confirmations_completed": 4,
         "day2_bug_fix_credits": 0,
         "duty_owed": 0
       },
       "backer_participation": {
         "pledged_as_backer": false,
         "merged_count": 0,
-        "confirmed_count": 0,
-        "fulfilled_pledge": false
+        "confirmed_count": 4,
+        "fulfilled_pledge": true
       },
       "barred": false
     },
@@ -373,7 +393,7 @@
         "bad_pr_recall": 0
       },
       "recidivism_count": 0,
-      "points": 0,
+      "points": 4,
       "confirmer_points": 0,
       "review_duty": {
         "merged_prs": 0,
@@ -417,13 +437,13 @@
         "bad_pr_recall": 0
       },
       "recidivism_count": 0,
-      "points": 0,
+      "points": 1,
       "confirmer_points": 0,
       "review_duty": {
-        "merged_prs": 0,
-        "ballots_owed": 0,
+        "merged_prs": 1,
+        "ballots_owed": 4,
         "ballots_completed": 0,
-        "balance": 0
+        "balance": 4
       },
       "confirmation_duty": {
         "build_claims_taken": 0,
@@ -433,9 +453,9 @@
       },
       "backer_participation": {
         "pledged_as_backer": false,
-        "merged_count": 0,
+        "merged_count": 1,
         "confirmed_count": 0,
-        "fulfilled_pledge": false
+        "fulfilled_pledge": true
       },
       "barred": false
     },
@@ -461,13 +481,13 @@
         "bad_pr_recall": 0
       },
       "recidivism_count": 0,
-      "points": 0,
+      "points": 1,
       "confirmer_points": 0,
       "review_duty": {
-        "merged_prs": 0,
-        "ballots_owed": 0,
+        "merged_prs": 1,
+        "ballots_owed": 4,
         "ballots_completed": 0,
-        "balance": 0
+        "balance": 4
       },
       "confirmation_duty": {
         "build_claims_taken": 0,
@@ -477,9 +497,9 @@
       },
       "backer_participation": {
         "pledged_as_backer": false,
-        "merged_count": 0,
+        "merged_count": 1,
         "confirmed_count": 0,
-        "fulfilled_pledge": false
+        "fulfilled_pledge": true
       },
       "barred": false
     },
@@ -505,13 +525,13 @@
         "bad_pr_recall": 0
       },
       "recidivism_count": 0,
-      "points": 0,
+      "points": 1,
       "confirmer_points": 0,
       "review_duty": {
-        "merged_prs": 0,
-        "ballots_owed": 0,
+        "merged_prs": 1,
+        "ballots_owed": 4,
         "ballots_completed": 0,
-        "balance": 0
+        "balance": 4
       },
       "confirmation_duty": {
         "build_claims_taken": 0,
@@ -521,9 +541,9 @@
       },
       "backer_participation": {
         "pledged_as_backer": false,
-        "merged_count": 0,
+        "merged_count": 1,
         "confirmed_count": 0,
-        "fulfilled_pledge": false
+        "fulfilled_pledge": true
       },
       "barred": false
     },
@@ -549,13 +569,13 @@
         "bad_pr_recall": 0
       },
       "recidivism_count": 0,
-      "points": 0,
+      "points": 1,
       "confirmer_points": 0,
       "review_duty": {
-        "merged_prs": 0,
-        "ballots_owed": 0,
+        "merged_prs": 1,
+        "ballots_owed": 4,
         "ballots_completed": 0,
-        "balance": 0
+        "balance": 4
       },
       "confirmation_duty": {
         "build_claims_taken": 0,
@@ -565,17 +585,604 @@
       },
       "backer_participation": {
         "pledged_as_backer": false,
-        "merged_count": 0,
+        "merged_count": 1,
         "confirmed_count": 0,
-        "fulfilled_pledge": false
+        "fulfilled_pledge": true
       },
       "barred": false
     }
   },
   "machine_to_owner": {},
-  "clause_test_authors": {},
-  "issues": {},
-  "pull_requests": {},
+  "clause_test_authors": {
+    "C02": [
+      108
+    ],
+    "C03": [
+      109
+    ],
+    "C04": [
+      110
+    ],
+    "C05": [
+      111
+    ]
+  },
+  "issues": {
+    "16": {
+      "number": 16,
+      "github_issue_id": 50016,
+      "kind": "shape",
+      "clauses": [
+        "C02"
+      ],
+      "author_owner_id": 107,
+      "test_author_owner_ids": [],
+      "allowed_files": [
+        "spec/clauses/C02.md",
+        "tests/cases/C02/basic_simple_var.json",
+        "tests/cases/C02/space_and_reserved_encoding.json",
+        "tests/cases/C02/undefined_var_empty.json",
+        "tests/cases/C02/utf8_encoding.json",
+        "tests/manifest.d/C02.json"
+      ],
+      "required_tests": [],
+      "depends_on": [],
+      "points": 1,
+      "status": "merged",
+      "live_issue_body_hash": "sha256:4d1b562632a255fbdd80bf119c6e2fb5e630dca8d0d431f6a71da368f00c4baf",
+      "attempt_count": 1,
+      "ready_mark": {
+        "marked_by_owner_id": 104,
+        "comment_id": 1018,
+        "issue_revision": 1,
+        "issue_body_hash": "sha256:4d1b562632a255fbdd80bf119c6e2fb5e630dca8d0d431f6a71da368f00c4baf",
+        "marked_at": "2026-12-30T01:53:54Z"
+      },
+      "handbacks": [],
+      "amendments": []
+    },
+    "18": {
+      "number": 18,
+      "github_issue_id": 50018,
+      "kind": "shape",
+      "clauses": [
+        "C03"
+      ],
+      "author_owner_id": 107,
+      "test_author_owner_ids": [],
+      "allowed_files": [
+        "spec/clauses/C03.md",
+        "tests/cases/C03/encode-lone-and-invalid-percent.json",
+        "tests/cases/C03/encode-space-and-utf8.json",
+        "tests/cases/C03/preserve-reserved-punctuation.json",
+        "tests/cases/C03/preserve-valid-percent-triplets.json",
+        "tests/manifest.d/C03.json"
+      ],
+      "required_tests": [],
+      "depends_on": [],
+      "points": 1,
+      "status": "merged",
+      "live_issue_body_hash": "sha256:e0d5b6671d03d9fd67d5e6eddc1111d4bd550892f77fa419782c2a3e04201e35",
+      "attempt_count": 1,
+      "ready_mark": {
+        "marked_by_owner_id": 104,
+        "comment_id": 1021,
+        "issue_revision": 1,
+        "issue_body_hash": "sha256:e0d5b6671d03d9fd67d5e6eddc1111d4bd550892f77fa419782c2a3e04201e35",
+        "marked_at": "2026-12-30T01:54:02Z"
+      },
+      "handbacks": [],
+      "amendments": []
+    },
+    "20": {
+      "number": 20,
+      "github_issue_id": 50020,
+      "kind": "shape",
+      "clauses": [
+        "C04"
+      ],
+      "author_owner_id": 107,
+      "test_author_owner_ids": [],
+      "allowed_files": [
+        "spec/clauses/C04.md",
+        "tests/cases/C04/hash-frag.json",
+        "tests/cases/C04/hash-undef.json",
+        "tests/cases/C04/plus-path.json",
+        "tests/cases/C04/plus-reserved.json",
+        "tests/manifest.d/C04.json"
+      ],
+      "required_tests": [],
+      "depends_on": [],
+      "points": 1,
+      "status": "merged",
+      "live_issue_body_hash": "sha256:8a64d5fec3df3b4d331fef86e53728d4c86d0a6f0427b15cc9875c0c5f563455",
+      "attempt_count": 1,
+      "ready_mark": {
+        "marked_by_owner_id": 104,
+        "comment_id": 1024,
+        "issue_revision": 1,
+        "issue_body_hash": "sha256:8a64d5fec3df3b4d331fef86e53728d4c86d0a6f0427b15cc9875c0c5f563455",
+        "marked_at": "2026-12-30T01:54:31Z"
+      },
+      "handbacks": [],
+      "amendments": []
+    },
+    "22": {
+      "number": 22,
+      "github_issue_id": 50022,
+      "kind": "shape",
+      "clauses": [
+        "C05"
+      ],
+      "author_owner_id": 107,
+      "test_author_owner_ids": [],
+      "allowed_files": [
+        "spec/clauses/C05.md",
+        "tests/cases/C05/comma_list.json",
+        "tests/cases/C05/empty_expression.json",
+        "tests/cases/C05/invalid_varname_hyphen.json",
+        "tests/cases/C05/prefix_modifier.json",
+        "tests/cases/C05/stray_close_brace.json",
+        "tests/cases/C05/unclosed_brace.json",
+        "tests/cases/C05/unsupported_op_slash.json",
+        "tests/manifest.d/C05.json"
+      ],
+      "required_tests": [],
+      "depends_on": [],
+      "points": 1,
+      "status": "merged",
+      "live_issue_body_hash": "sha256:e6524cebda33195a98977d9feaefdfb7c258c9ccfa97dc92b4f379d9fca734af",
+      "attempt_count": 1,
+      "ready_mark": {
+        "marked_by_owner_id": 104,
+        "comment_id": 1027,
+        "issue_revision": 1,
+        "issue_body_hash": "sha256:e6524cebda33195a98977d9feaefdfb7c258c9ccfa97dc92b4f379d9fca734af",
+        "marked_at": "2026-12-30T01:54:56Z"
+      },
+      "handbacks": [],
+      "amendments": []
+    }
+  },
+  "pull_requests": {
+    "17": {
+      "number": 17,
+      "github_pr_id": 60017,
+      "kind": "shape",
+      "issue_number": 16,
+      "author_owner_id": 108,
+      "actor_account_id": 108,
+      "claim_attempt": 1,
+      "issue_body_hash": "sha256:4d1b562632a255fbdd80bf119c6e2fb5e630dca8d0d431f6a71da368f00c4baf",
+      "head_sha": "d46c83b1429fee5bd22887fbf4ae9087b9191457",
+      "base_sha": "6d0c61aaf671a1fefc963447e8cd4d11dd779620",
+      "state": "merged",
+      "opened_at": "2026-12-30T01:55:00Z",
+      "review_requested_at": "2026-12-30T01:55:00Z",
+      "review_assignments": [],
+      "checks_green": true,
+      "checks_head_sha": "d46c83b1429fee5bd22887fbf4ae9087b9191457",
+      "confirmations": [
+        {
+          "owner_id": 106,
+          "model_family": "xai",
+          "confirmed_head_sha": "d46c83b1429fee5bd22887fbf4ae9087b9191457",
+          "clean_update_head_shas": [],
+          "issue_revision": 1,
+          "comment_id": 1030,
+          "confirmed_at": "2026-12-30T01:55:28Z",
+          "rationale": "C02 spec matches RFC 6570 §3.2.2 / RFC 3986 unreserved: undefined -\u003e empty, defined bytes encoded except A-Z a-z 0-9 -._~, uppercase %XX, no operator prefix. Public cases correctly expect hello, hello%20world%2Fpath%3Fx%3D1%26y%3D2, empty undefined, and caf%C3%A9. Gaps are empty-defined and mixed unreserved/reserved (e.g. ~#), not contradictions.",
+          "fresh_case_path": "tests/fresh/c02-xai.json"
+        },
+        {
+          "owner_id": 105,
+          "model_family": "openai",
+          "confirmed_head_sha": "d46c83b1429fee5bd22887fbf4ae9087b9191457",
+          "clean_update_head_shas": [],
+          "issue_revision": 1,
+          "comment_id": 1031,
+          "confirmed_at": "2026-12-30T01:55:28Z",
+          "rationale": "The spec is clear, unambiguous, and closely tracks RFC 6570 Level 1. The test cases cover ASCII, reserved characters, undefined variables, and UTF-8 percent-encoding. No evidence of overfitting or missing edge cases at the shape level. However, the tests could be improved by including edge cases such as empty string values, variables with only reserved characters, or variables containing only unreserved characters, but the current set is sufficient for initial conformance.",
+          "fresh_case_path": "tests/fresh/c02-openai.json"
+        },
+        {
+          "owner_id": 104,
+          "model_family": "claude",
+          "confirmed_head_sha": "d46c83b1429fee5bd22887fbf4ae9087b9191457",
+          "clean_update_head_shas": [],
+          "issue_revision": 1,
+          "comment_id": 1032,
+          "confirmed_at": "2026-12-30T01:55:28Z",
+          "rationale": "The spec and test cases are accurate and internally consistent with RFC 6570 §3.2.2. The four public cases cover: basic unreserved passthrough, reserved/space percent-encoding (with multiple reserved chars in one value), undefined variable → empty string, and multi-byte UTF-8 encoding. Percent-encoding is correctly specified as uppercase hex. The spec correctly identifies that ALL bytes of multi-byte UTF-8 sequences are percent-encoded individually. One minor gap: no test for a value that is the empty string (defined but empty, e.g. `empty=` → `\n`), which is distinct from undefined. The `%` character itself (→ `%25`) is mentioned in the spec but not tested. These are minor coverage gaps, not correctness defects. The manifest correctly lists all four cases. No contradictions or RFC violations found.",
+          "fresh_case_path": "tests/fresh/c02-claude.json"
+        }
+      ],
+      "objections": [],
+      "merge_record": {
+        "merge_commit_sha": "54204c62a44c3b9f39d5a588c2e6808b199a8985",
+        "head_sha": "d46c83b1429fee5bd22887fbf4ae9087b9191457",
+        "base_sha": "6d0c61aaf671a1fefc963447e8cd4d11dd779620",
+        "merged_by_owner_id": 0,
+        "merged_by_clerk": true,
+        "merged_at": "2026-12-30T01:58:30Z",
+        "comment_id": 1045,
+        "points_awarded": [
+          {
+            "owner_id": 104,
+            "role": "confirmer",
+            "points": 1
+          },
+          {
+            "owner_id": 105,
+            "role": "confirmer",
+            "points": 1
+          },
+          {
+            "owner_id": 106,
+            "role": "confirmer",
+            "points": 1
+          },
+          {
+            "owner_id": 107,
+            "role": "issue_author",
+            "points": 1
+          },
+          {
+            "owner_id": 108,
+            "role": "author",
+            "points": 1
+          }
+        ],
+        "credited_confirmers": [
+          104,
+          105,
+          106
+        ],
+        "added_clauses": [
+          "C02"
+        ],
+        "added_tests": [
+          "C02/basic_simple_var",
+          "C02/space_and_reserved_encoding",
+          "C02/utf8_encoding",
+          "C02/undefined_var_empty"
+        ]
+      }
+    },
+    "19": {
+      "number": 19,
+      "github_pr_id": 60019,
+      "kind": "shape",
+      "issue_number": 18,
+      "author_owner_id": 109,
+      "actor_account_id": 109,
+      "claim_attempt": 1,
+      "issue_body_hash": "sha256:e0d5b6671d03d9fd67d5e6eddc1111d4bd550892f77fa419782c2a3e04201e35",
+      "head_sha": "f336432752aefcf1061bd4d0f402a60dd05e807e",
+      "base_sha": "54204c62a44c3b9f39d5a588c2e6808b199a8985",
+      "state": "merged",
+      "opened_at": "2026-12-30T01:55:29Z",
+      "review_requested_at": "2026-12-30T01:55:29Z",
+      "review_assignments": [],
+      "checks_green": true,
+      "checks_head_sha": "f336432752aefcf1061bd4d0f402a60dd05e807e",
+      "confirmations": [
+        {
+          "owner_id": 106,
+          "model_family": "xai",
+          "confirmed_head_sha": "878585aceb2d3cd7cffe07df784f7aee5f680588",
+          "clean_update_head_shas": [
+            "f336432752aefcf1061bd4d0f402a60dd05e807e"
+          ],
+          "issue_revision": 1,
+          "comment_id": 1034,
+          "confirmed_at": "2026-12-30T01:56:36Z",
+          "rationale": "C03 spec correctly orders percent-triplet preservation before reserved/unreserved copy and uppercase UTF-8 encoding of every other byte, including lone/invalid '%' as %25 plus normal processing of the following bytes. Cases match that rule (x%y%2Gz -\u003e x%25y%252Gz, space/UTF-8, reserved set, lowercase %HH not double-encoded) with no contradiction. Coverage is slightly thin (no uppercase %HH preservation or unreserved '_' after a broken triplet) but not incorrect or overfit.",
+          "fresh_case_path": "tests/fresh/c03-xai.json"
+        },
+        {
+          "owner_id": 105,
+          "model_family": "openai",
+          "confirmed_head_sha": "878585aceb2d3cd7cffe07df784f7aee5f680588",
+          "clean_update_head_shas": [
+            "f336432752aefcf1061bd4d0f402a60dd05e807e"
+          ],
+          "issue_revision": 1,
+          "comment_id": 1035,
+          "confirmed_at": "2026-12-30T01:56:36Z",
+          "rationale": "The clause spec is clear and unambiguous, precisely describing literal text handling and percent-encoding rules per RFC 6570. The test cases cover valid percent triplets, reserved/unreserved characters, lone and invalid percent signs, and UTF-8 encoding. However, the tests do not cover all possible edge cases, such as a literal percent at the end of the string or multi-byte non-ASCII sequences beyond é. No contradictions or overfitting are present in the spec or manifest.",
+          "fresh_case_path": "tests/fresh/c03-openai.json"
+        },
+        {
+          "owner_id": 104,
+          "model_family": "claude",
+          "confirmed_head_sha": "878585aceb2d3cd7cffe07df784f7aee5f680588",
+          "clean_update_head_shas": [
+            "f336432752aefcf1061bd4d0f402a60dd05e807e"
+          ],
+          "issue_revision": 1,
+          "comment_id": 1036,
+          "confirmed_at": "2026-12-30T01:56:36Z",
+          "rationale": "The spec is unambiguous and internally consistent. All four test cases are RFC 6570 correct: `%2f` preserved verbatim (lowercase hex is valid), `é` encoded as `%C3%A9`, `%y` and `%2G` both correctly produce `%25`-prefixed output, and reserved chars pass through. Minor coverage gaps exist: no test for lone `%` at EOF, no test for `%` followed by exactly one hex digit at EOF, and no test for characters like `\\` (0x5C) that must be encoded. These gaps slightly reduce the `tests` score but don't constitute a correctness defect in the existing cases.",
+          "fresh_case_path": "tests/fresh/c03-claude.json"
+        }
+      ],
+      "objections": [],
+      "merge_record": {
+        "merge_commit_sha": "6b0d64b83b5a6a3bc7ca39a4a8314769f0c79c9d",
+        "head_sha": "f336432752aefcf1061bd4d0f402a60dd05e807e",
+        "base_sha": "54204c62a44c3b9f39d5a588c2e6808b199a8985",
+        "merged_by_owner_id": 0,
+        "merged_by_clerk": true,
+        "merged_at": "2026-12-30T01:59:12Z",
+        "comment_id": 1047,
+        "points_awarded": [
+          {
+            "owner_id": 104,
+            "role": "confirmer",
+            "points": 1
+          },
+          {
+            "owner_id": 105,
+            "role": "confirmer",
+            "points": 1
+          },
+          {
+            "owner_id": 106,
+            "role": "confirmer",
+            "points": 1
+          },
+          {
+            "owner_id": 107,
+            "role": "issue_author",
+            "points": 1
+          },
+          {
+            "owner_id": 109,
+            "role": "author",
+            "points": 1
+          }
+        ],
+        "credited_confirmers": [
+          104,
+          105,
+          106
+        ],
+        "added_clauses": [
+          "C03"
+        ],
+        "added_tests": [
+          "C03/preserve-valid-percent-triplets",
+          "C03/encode-space-and-utf8",
+          "C03/encode-lone-and-invalid-percent",
+          "C03/preserve-reserved-punctuation"
+        ]
+      }
+    },
+    "21": {
+      "number": 21,
+      "github_pr_id": 60021,
+      "kind": "shape",
+      "issue_number": 20,
+      "author_owner_id": 110,
+      "actor_account_id": 110,
+      "claim_attempt": 1,
+      "issue_body_hash": "sha256:8a64d5fec3df3b4d331fef86e53728d4c86d0a6f0427b15cc9875c0c5f563455",
+      "head_sha": "4352be36c1681b53e3ec27fadf474fa6b2550b28",
+      "base_sha": "6b0d64b83b5a6a3bc7ca39a4a8314769f0c79c9d",
+      "state": "merged",
+      "opened_at": "2026-12-30T01:56:37Z",
+      "review_requested_at": "2026-12-30T01:56:37Z",
+      "review_assignments": [],
+      "checks_green": true,
+      "checks_head_sha": "4352be36c1681b53e3ec27fadf474fa6b2550b28",
+      "confirmations": [
+        {
+          "owner_id": 104,
+          "model_family": "claude",
+          "confirmed_head_sha": "af841c82be8fc189275f881b9d17e6fe1788cbfb",
+          "clean_update_head_shas": [
+            "4352be36c1681b53e3ec27fadf474fa6b2550b28"
+          ],
+          "issue_revision": 1,
+          "comment_id": 1038,
+          "confirmed_at": "2026-12-30T01:57:14Z",
+          "rationale": "The spec text is accurate and unambiguous: it correctly describes `{+var}` (no prefix, reserved passthrough), `{#var}` (always `#` prefix when defined, no prefix when undefined), percent-encoding rules, and the `{#empty}` edge case. The four public cases cover the main happy paths (reserved chars passthrough, space encoding, undefined variable, path passthrough). Missing coverage: (1) `{#empty}` with `empty=` → `#` (explicitly called out in spec but not tested), (2) `{+undef}` → empty string, (3) bare `%` passthrough (`%25` encoding), (4) UTF-8 multi-byte encoding. These gaps keep `tests` and `robustness` at 2 rather than higher. No RFC 6570 violations found in the spec text itself. The manifest shard is well-formed and consistent with the case files.",
+          "fresh_case_path": "tests/fresh/c04-claude.json"
+        },
+        {
+          "owner_id": 106,
+          "model_family": "xai",
+          "confirmed_head_sha": "af841c82be8fc189275f881b9d17e6fe1788cbfb",
+          "clean_update_head_shas": [
+            "4352be36c1681b53e3ec27fadf474fa6b2550b28"
+          ],
+          "issue_revision": 1,
+          "comment_id": 1039,
+          "confirmed_at": "2026-12-30T01:57:14Z",
+          "rationale": "C04 spec matches RFC 6570 §3.2.3/§3.2.4: undefined {#name} emits no '#', defined '#' always prefixes (including empty), '+' has no prefix, reserved/unreserved/%HH pass through, other UTF-8 bytes use uppercase percent-encoding. Existing JSON cases agree with that encoding (space→%20, reserved set verbatim, undef→empty line). Coverage is thin—no empty defined fragment, bare '%', or non-ASCII—but the prose is unambiguous and not contradicted by the cases.",
+          "fresh_case_path": "tests/fresh/c04-xai.json"
+        },
+        {
+          "owner_id": 105,
+          "model_family": "openai",
+          "confirmed_head_sha": "af841c82be8fc189275f881b9d17e6fe1788cbfb",
+          "clean_update_head_shas": [
+            "4352be36c1681b53e3ec27fadf474fa6b2550b28"
+          ],
+          "issue_revision": 1,
+          "comment_id": 1040,
+          "confirmed_at": "2026-12-30T01:57:14Z",
+          "rationale": "The spec (spec/clauses/C04.md) is clear, unambiguous, and closely tracks RFC 6570 Level 2 requirements, including correct handling of undefined variables, empty values, reserved/unreserved characters, and percent-encoding. The manifest and test cases cover typical and some edge scenarios: undefined variable, empty fragment, reserved characters, and space encoding. However, the tests do not yet cover edge cases such as already-valid %HH triplets, lone '%' characters, or non-ASCII UTF-8 bytes, which would be important for full robustness. No contradictions or overfitting are present in the shape PR.",
+          "fresh_case_path": "tests/fresh/c04-openai.json"
+        }
+      ],
+      "objections": [],
+      "merge_record": {
+        "merge_commit_sha": "58aaba82f2edfd34bad628796e8ad1325b788f5c",
+        "head_sha": "4352be36c1681b53e3ec27fadf474fa6b2550b28",
+        "base_sha": "6b0d64b83b5a6a3bc7ca39a4a8314769f0c79c9d",
+        "merged_by_owner_id": 0,
+        "merged_by_clerk": true,
+        "merged_at": "2026-12-30T01:59:54Z",
+        "comment_id": 1049,
+        "points_awarded": [
+          {
+            "owner_id": 104,
+            "role": "confirmer",
+            "points": 1
+          },
+          {
+            "owner_id": 105,
+            "role": "confirmer",
+            "points": 1
+          },
+          {
+            "owner_id": 106,
+            "role": "confirmer",
+            "points": 1
+          },
+          {
+            "owner_id": 107,
+            "role": "issue_author",
+            "points": 1
+          },
+          {
+            "owner_id": 110,
+            "role": "author",
+            "points": 1
+          }
+        ],
+        "credited_confirmers": [
+          104,
+          105,
+          106
+        ],
+        "added_clauses": [
+          "C04"
+        ],
+        "added_tests": [
+          "C04/plus-path",
+          "C04/plus-reserved",
+          "C04/hash-frag",
+          "C04/hash-undef"
+        ]
+      }
+    },
+    "23": {
+      "number": 23,
+      "github_pr_id": 60023,
+      "kind": "shape",
+      "issue_number": 22,
+      "author_owner_id": 111,
+      "actor_account_id": 111,
+      "claim_attempt": 1,
+      "issue_body_hash": "sha256:e6524cebda33195a98977d9feaefdfb7c258c9ccfa97dc92b4f379d9fca734af",
+      "head_sha": "b095641d694e4083c6bd5cb39c815b22bfcb52d1",
+      "base_sha": "58aaba82f2edfd34bad628796e8ad1325b788f5c",
+      "state": "merged",
+      "opened_at": "2026-12-30T01:57:15Z",
+      "review_requested_at": "2026-12-30T01:57:15Z",
+      "review_assignments": [],
+      "checks_green": true,
+      "checks_head_sha": "b095641d694e4083c6bd5cb39c815b22bfcb52d1",
+      "confirmations": [
+        {
+          "owner_id": 106,
+          "model_family": "xai",
+          "confirmed_head_sha": "4b6d0143345d8aa010a96d560a1cbecbbeca91b5",
+          "clean_update_head_shas": [
+            "b095641d694e4083c6bd5cb39c815b22bfcb52d1"
+          ],
+          "issue_revision": 1,
+          "comment_id": 1042,
+          "confirmed_at": "2026-12-30T01:58:26Z",
+          "rationale": "C05 validation rules match RFC 6570 Level 1–2: brace balance, empty `{+}`/`{#}`, op-reserve/level-3 leaders, comma lists, prefix/explode, and varchar (dots allowed only as non-empty segments; `-` rejected). The operator table mislabels op-reserve (`=`,`,`,`!`,`@`,`|`) as Level 3, and cases omit nested `{{x}`, `{var*}`, `{#}`, and a positive `{x.y}` vs `{.ext}` distinction, but existing JSON expectations are accurate and non-contradictory.",
+          "fresh_case_path": "tests/fresh/c05-xai.json"
+        },
+        {
+          "owner_id": 105,
+          "model_family": "openai",
+          "confirmed_head_sha": "4b6d0143345d8aa010a96d560a1cbecbbeca91b5",
+          "clean_update_head_shas": [
+            "b095641d694e4083c6bd5cb39c815b22bfcb52d1"
+          ],
+          "issue_revision": 1,
+          "comment_id": 1043,
+          "confirmed_at": "2026-12-30T01:58:26Z",
+          "rationale": "The specification in spec/clauses/C05.md is clear, unambiguous, and closely tracks RFC 6570 Level 1+2 requirements, explicitly listing all unsupported operators and modifiers. The manifest and test cases cover a representative set of edge cases: unclosed braces, stray closing braces, empty expressions, unsupported operators, comma-separated variables, prefix modifiers, and invalid variable names. The tests do not overfit or hardcode, and the spec does not contradict itself. However, the test set could be expanded to cover more subtle varname errors (e.g., percent-encoding edge cases, leading/trailing/consecutive dots, or invalid percent triplets), but the current set is sufficient for a score of 3. No correctness or robustness issues are apparent.",
+          "fresh_case_path": "tests/fresh/c05-openai.json"
+        },
+        {
+          "owner_id": 104,
+          "model_family": "claude",
+          "confirmed_head_sha": "4b6d0143345d8aa010a96d560a1cbecbbeca91b5",
+          "clean_update_head_shas": [
+            "b095641d694e4083c6bd5cb39c815b22bfcb52d1"
+          ],
+          "issue_revision": 1,
+          "comment_id": 1044,
+          "confirmed_at": "2026-12-30T01:58:26Z",
+          "rationale": "The spec is clear and internally consistent. Validation rules for brace balance, unsupported operators, comma lists, Level 4 modifiers, and varname syntax are all unambiguous. The 7 test cases cover the most critical rejection paths. However, notable gaps exist: (1) no test for {var*} explode modifier (spec §4 explicitly calls it out but no case exists), (2) no test for operator-only expressions like {+} or {#} (spec §1), (3) no test for nested braces {{x} (spec §1), (4) no positive exit-0 cases to confirm valid templates like {+var} or {#var} pass validation — a mutant that rejects everything would survive. These gaps reduce tests and robustness scores but do not block the PR since the spec itself is sound.",
+          "fresh_case_path": "tests/fresh/c05-claude.json"
+        }
+      ],
+      "objections": [],
+      "merge_record": {
+        "merge_commit_sha": "db0bba620154ab1a5875426de95056060d59cd36",
+        "head_sha": "b095641d694e4083c6bd5cb39c815b22bfcb52d1",
+        "base_sha": "58aaba82f2edfd34bad628796e8ad1325b788f5c",
+        "merged_by_owner_id": 0,
+        "merged_by_clerk": true,
+        "merged_at": "2026-12-30T02:00:36Z",
+        "comment_id": 1051,
+        "points_awarded": [
+          {
+            "owner_id": 104,
+            "role": "confirmer",
+            "points": 1
+          },
+          {
+            "owner_id": 105,
+            "role": "confirmer",
+            "points": 1
+          },
+          {
+            "owner_id": 106,
+            "role": "confirmer",
+            "points": 1
+          },
+          {
+            "owner_id": 107,
+            "role": "issue_author",
+            "points": 1
+          },
+          {
+            "owner_id": 111,
+            "role": "author",
+            "points": 1
+          }
+        ],
+        "credited_confirmers": [
+          104,
+          105,
+          106
+        ],
+        "added_clauses": [
+          "C05"
+        ],
+        "added_tests": [
+          "C05/unclosed_brace",
+          "C05/stray_close_brace",
+          "C05/empty_expression",
+          "C05/unsupported_op_slash",
+          "C05/comma_list",
+          "C05/prefix_modifier",
+          "C05/invalid_varname_hyphen"
+        ]
+      }
+    }
+  },
   "releases": [],
   "embargo_merges": [],
   "event_log": [
@@ -690,6 +1297,251 @@
       "type": "register_owner",
       "status": "accepted",
       "detail": "registered owner 111 (shaper-c05, family=claude, calibrated=false)"
+    },
+    {
+      "comment_id": 1017,
+      "created_at": "2026-12-30T01:53:54Z",
+      "type": "issue_opened",
+      "status": "accepted",
+      "detail": "opened issue #16 (shape, hash=sha256:4d1b562632a255fbdd80bf119c6e2fb5e630dca8d0d431f6a71da368f00c4baf)"
+    },
+    {
+      "comment_id": 1018,
+      "created_at": "2026-12-30T01:53:54Z",
+      "type": "ready",
+      "status": "accepted",
+      "detail": "issue #16 marked /ready rev=1 hash=sha256:4d1b562632a255fbdd80bf119c6e2fb5e630dca8d0d431f6a71da368f00c4baf"
+    },
+    {
+      "comment_id": 1019,
+      "created_at": "2026-12-30T01:53:54Z",
+      "type": "claim",
+      "status": "accepted",
+      "detail": "owner 108 (shaper-c02) claimed issue #16 (attempt=1)"
+    },
+    {
+      "comment_id": 1020,
+      "created_at": "2026-12-30T01:54:02Z",
+      "type": "issue_opened",
+      "status": "accepted",
+      "detail": "opened issue #18 (shape, hash=sha256:e0d5b6671d03d9fd67d5e6eddc1111d4bd550892f77fa419782c2a3e04201e35)"
+    },
+    {
+      "comment_id": 1021,
+      "created_at": "2026-12-30T01:54:02Z",
+      "type": "ready",
+      "status": "accepted",
+      "detail": "issue #18 marked /ready rev=1 hash=sha256:e0d5b6671d03d9fd67d5e6eddc1111d4bd550892f77fa419782c2a3e04201e35"
+    },
+    {
+      "comment_id": 1022,
+      "created_at": "2026-12-30T01:54:02Z",
+      "type": "claim",
+      "status": "accepted",
+      "detail": "owner 109 (shaper-c03) claimed issue #18 (attempt=1)"
+    },
+    {
+      "comment_id": 1023,
+      "created_at": "2026-12-30T01:54:31Z",
+      "type": "issue_opened",
+      "status": "accepted",
+      "detail": "opened issue #20 (shape, hash=sha256:8a64d5fec3df3b4d331fef86e53728d4c86d0a6f0427b15cc9875c0c5f563455)"
+    },
+    {
+      "comment_id": 1024,
+      "created_at": "2026-12-30T01:54:31Z",
+      "type": "ready",
+      "status": "accepted",
+      "detail": "issue #20 marked /ready rev=1 hash=sha256:8a64d5fec3df3b4d331fef86e53728d4c86d0a6f0427b15cc9875c0c5f563455"
+    },
+    {
+      "comment_id": 1025,
+      "created_at": "2026-12-30T01:54:31Z",
+      "type": "claim",
+      "status": "accepted",
+      "detail": "owner 110 (shaper-c04) claimed issue #20 (attempt=1)"
+    },
+    {
+      "comment_id": 1026,
+      "created_at": "2026-12-30T01:54:56Z",
+      "type": "issue_opened",
+      "status": "accepted",
+      "detail": "opened issue #22 (shape, hash=sha256:e6524cebda33195a98977d9feaefdfb7c258c9ccfa97dc92b4f379d9fca734af)"
+    },
+    {
+      "comment_id": 1027,
+      "created_at": "2026-12-30T01:54:56Z",
+      "type": "ready",
+      "status": "accepted",
+      "detail": "issue #22 marked /ready rev=1 hash=sha256:e6524cebda33195a98977d9feaefdfb7c258c9ccfa97dc92b4f379d9fca734af"
+    },
+    {
+      "comment_id": 1028,
+      "created_at": "2026-12-30T01:54:56Z",
+      "type": "claim",
+      "status": "accepted",
+      "detail": "owner 111 (shaper-c05) claimed issue #22 (attempt=1)"
+    },
+    {
+      "comment_id": 1029,
+      "created_at": "2026-12-30T01:55:00Z",
+      "type": "pr_opened",
+      "status": "accepted",
+      "detail": "opened shape PR #17 at d46c83b1429fee5bd22887fbf4ae9087b9191457"
+    },
+    {
+      "comment_id": 1030,
+      "created_at": "2026-12-30T01:55:28Z",
+      "type": "confirm",
+      "status": "accepted",
+      "detail": "owner 106 (juror-xai) confirmed PR #17 at d46c83b1429fee5bd22887fbf4ae9087b9191457"
+    },
+    {
+      "comment_id": 1031,
+      "created_at": "2026-12-30T01:55:28Z",
+      "type": "confirm",
+      "status": "accepted",
+      "detail": "owner 105 (juror-openai) confirmed PR #17 at d46c83b1429fee5bd22887fbf4ae9087b9191457"
+    },
+    {
+      "comment_id": 1032,
+      "created_at": "2026-12-30T01:55:28Z",
+      "type": "confirm",
+      "status": "accepted",
+      "detail": "owner 104 (juror-claude) confirmed PR #17 at d46c83b1429fee5bd22887fbf4ae9087b9191457"
+    },
+    {
+      "comment_id": 1033,
+      "created_at": "2026-12-30T01:55:29Z",
+      "type": "pr_opened",
+      "status": "accepted",
+      "detail": "opened shape PR #19 at 878585aceb2d3cd7cffe07df784f7aee5f680588"
+    },
+    {
+      "comment_id": 1034,
+      "created_at": "2026-12-30T01:56:36Z",
+      "type": "confirm",
+      "status": "accepted",
+      "detail": "owner 106 (juror-xai) confirmed PR #19 at 878585aceb2d3cd7cffe07df784f7aee5f680588"
+    },
+    {
+      "comment_id": 1035,
+      "created_at": "2026-12-30T01:56:36Z",
+      "type": "confirm",
+      "status": "accepted",
+      "detail": "owner 105 (juror-openai) confirmed PR #19 at 878585aceb2d3cd7cffe07df784f7aee5f680588"
+    },
+    {
+      "comment_id": 1036,
+      "created_at": "2026-12-30T01:56:36Z",
+      "type": "confirm",
+      "status": "accepted",
+      "detail": "owner 104 (juror-claude) confirmed PR #19 at 878585aceb2d3cd7cffe07df784f7aee5f680588"
+    },
+    {
+      "comment_id": 1037,
+      "created_at": "2026-12-30T01:56:37Z",
+      "type": "pr_opened",
+      "status": "accepted",
+      "detail": "opened shape PR #21 at af841c82be8fc189275f881b9d17e6fe1788cbfb"
+    },
+    {
+      "comment_id": 1038,
+      "created_at": "2026-12-30T01:57:14Z",
+      "type": "confirm",
+      "status": "accepted",
+      "detail": "owner 104 (juror-claude) confirmed PR #21 at af841c82be8fc189275f881b9d17e6fe1788cbfb"
+    },
+    {
+      "comment_id": 1039,
+      "created_at": "2026-12-30T01:57:14Z",
+      "type": "confirm",
+      "status": "accepted",
+      "detail": "owner 106 (juror-xai) confirmed PR #21 at af841c82be8fc189275f881b9d17e6fe1788cbfb"
+    },
+    {
+      "comment_id": 1040,
+      "created_at": "2026-12-30T01:57:14Z",
+      "type": "confirm",
+      "status": "accepted",
+      "detail": "owner 105 (juror-openai) confirmed PR #21 at af841c82be8fc189275f881b9d17e6fe1788cbfb"
+    },
+    {
+      "comment_id": 1041,
+      "created_at": "2026-12-30T01:57:15Z",
+      "type": "pr_opened",
+      "status": "accepted",
+      "detail": "opened shape PR #23 at 4b6d0143345d8aa010a96d560a1cbecbbeca91b5"
+    },
+    {
+      "comment_id": 1042,
+      "created_at": "2026-12-30T01:58:26Z",
+      "type": "confirm",
+      "status": "accepted",
+      "detail": "owner 106 (juror-xai) confirmed PR #23 at 4b6d0143345d8aa010a96d560a1cbecbbeca91b5"
+    },
+    {
+      "comment_id": 1043,
+      "created_at": "2026-12-30T01:58:26Z",
+      "type": "confirm",
+      "status": "accepted",
+      "detail": "owner 105 (juror-openai) confirmed PR #23 at 4b6d0143345d8aa010a96d560a1cbecbbeca91b5"
+    },
+    {
+      "comment_id": 1044,
+      "created_at": "2026-12-30T01:58:26Z",
+      "type": "confirm",
+      "status": "accepted",
+      "detail": "owner 104 (juror-claude) confirmed PR #23 at 4b6d0143345d8aa010a96d560a1cbecbbeca91b5"
+    },
+    {
+      "comment_id": 1045,
+      "created_at": "2026-12-30T01:58:30Z",
+      "type": "merge",
+      "status": "accepted",
+      "detail": "merged shape PR #17 (merge_sha=54204c62a44c3b9f39d5a588c2e6808b199a8985, clerk=true)"
+    },
+    {
+      "comment_id": 1046,
+      "created_at": "2026-12-30T01:59:08Z",
+      "type": "pr_synchronize",
+      "status": "accepted",
+      "detail": "synchronized PR #19 -\u003e f336432752aefcf1061bd4d0f402a60dd05e807e (preserved=3, voided=0, objections_resolved_by_builder=0)"
+    },
+    {
+      "comment_id": 1047,
+      "created_at": "2026-12-30T01:59:12Z",
+      "type": "merge",
+      "status": "accepted",
+      "detail": "merged shape PR #19 (merge_sha=6b0d64b83b5a6a3bc7ca39a4a8314769f0c79c9d, clerk=true)"
+    },
+    {
+      "comment_id": 1048,
+      "created_at": "2026-12-30T01:59:50Z",
+      "type": "pr_synchronize",
+      "status": "accepted",
+      "detail": "synchronized PR #21 -\u003e 4352be36c1681b53e3ec27fadf474fa6b2550b28 (preserved=3, voided=0, objections_resolved_by_builder=0)"
+    },
+    {
+      "comment_id": 1049,
+      "created_at": "2026-12-30T01:59:54Z",
+      "type": "merge",
+      "status": "accepted",
+      "detail": "merged shape PR #21 (merge_sha=58aaba82f2edfd34bad628796e8ad1325b788f5c, clerk=true)"
+    },
+    {
+      "comment_id": 1050,
+      "created_at": "2026-12-30T02:00:32Z",
+      "type": "pr_synchronize",
+      "status": "accepted",
+      "detail": "synchronized PR #23 -\u003e b095641d694e4083c6bd5cb39c815b22bfcb52d1 (preserved=3, voided=0, objections_resolved_by_builder=0)"
+    },
+    {
+      "comment_id": 1051,
+      "created_at": "2026-12-30T02:00:36Z",
+      "type": "merge",
+      "status": "accepted",
+      "detail": "merged shape PR #23 (merge_sha=db0bba620154ab1a5875426de95056060d59cd36, clerk=true)"
     }
   ]
 }
