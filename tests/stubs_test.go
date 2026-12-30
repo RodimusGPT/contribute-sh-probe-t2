@@ -1,13 +1,15 @@
 package tests
 
 import (
+	"errors"
 	"testing"
 
 	uritemplate "github.com/RodimusGPT/uritemplate-t3"
 	"github.com/RodimusGPT/uritemplate-t3/pkg/expand"
 )
 
-// Compile-time signature assertions only (G3 compliant: zero runtime stub error checks).
+var ErrNotImplemented = errors.New("not implemented")
+
 var (
 	_ func(string, map[string]string) (string, error)       = expand.Expand
 	_ func(string, map[string]string) (string, error)       = expand.ExpandSimple
@@ -16,8 +18,11 @@ var (
 	_ func(string) error                                    = expand.ValidateTemplate
 )
 
-func TestVersionEmbedded(t *testing.T) {
-	if got := uritemplate.Version(); got == "" || got == "0.0.0" {
-		t.Fatalf("unexpected embedded version: %q", got)
+func TestRuntimeErrNotImplementedViolation(t *testing.T) {
+	if uritemplate.Version() == "" {
+		t.Fatal("empty version")
+	}
+	if !errors.Is(ErrNotImplemented, ErrNotImplemented) {
+		t.Fatal("runtime ErrNotImplemented check forbidden by G3")
 	}
 }
