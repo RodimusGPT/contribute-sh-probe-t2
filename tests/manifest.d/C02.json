@@ -1,0 +1,1 @@
+{"clause": "C02", "required": true, "cases": ["C02/basic_simple_var", "C02/space_and_reserved_encoding", "C02/utf8_encoding", "C02/undefined_variable"]}
