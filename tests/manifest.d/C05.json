@@ -1,0 +1,13 @@
+{
+  "clause": "C05",
+  "required": true,
+  "cases": [
+    "C05/unclosed_brace",
+    "C05/stray_close_brace",
+    "C05/empty_expression",
+    "C05/unsupported_op_slash",
+    "C05/comma_list",
+    "C05/prefix_modifier",
+    "C05/invalid_varname_hyphen"
+  ]
+}

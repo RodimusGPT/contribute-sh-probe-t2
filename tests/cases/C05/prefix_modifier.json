@@ -1,0 +1,9 @@
+{
+  "args": [
+    "{var:3}",
+    "var=hello"
+  ],
+  "stdin": "",
+  "stdout": "",
+  "exit": 1
+}

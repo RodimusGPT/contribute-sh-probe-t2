@@ -1,0 +1,9 @@
+{
+  "args": [
+    "{bad-name}",
+    "bad-name=oops"
+  ],
+  "stdin": "",
+  "stdout": "",
+  "exit": 1
+}
