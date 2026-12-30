@@ -1,0 +1,9 @@
+{
+  "args": [
+    "{#frag}",
+    "frag=x/y z"
+  ],
+  "stdin": "",
+  "stdout": "#x/y%20z\n",
+  "exit": 0
+}
