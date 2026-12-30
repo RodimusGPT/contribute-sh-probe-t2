@@ -21,10 +21,12 @@
       111
     ],
     "redraw_hours": 6,
+    "version_tag": "v1.0.0",
+    "release_tagged_at": "2026-12-30T02:46:23Z",
     "last_main_merge_at": "2026-12-30T02:34:08Z",
-    "last_reconciled_at": "2026-12-30T02:34:08Z",
-    "last_processed_comment_id": 1086,
-    "ndjson_sha256": "sha256:d416b9555f97b7c1e39d12407131df9e60850b7c23cefd7535fb008b52e55c46",
+    "last_reconciled_at": "2026-12-30T02:46:23Z",
+    "last_processed_comment_id": 1088,
+    "ndjson_sha256": "sha256:4863ad8729ccda4b90da2305d0d8c2d9eb052d4db932ce0d1fd2c4b91e6533b9",
     "duplicate_events_ignored": 0
   },
   "system": {
@@ -1722,7 +1724,14 @@
       }
     }
   },
-  "releases": [],
+  "releases": [
+    {
+      "tag": "v1.0.0",
+      "automated": true,
+      "tagged_at": "2026-12-30T02:46:23Z",
+      "comment_id": 1088
+    }
+  ],
   "embargo_merges": [],
   "event_log": [
     {
@@ -2305,6 +2314,13 @@
       "type": "merge",
       "status": "accepted",
       "detail": "merged build PR #32 (merge_sha=2605bfb3506d7b8d483736be2ff47b196d6ce001, clerk=true)"
+    },
+    {
+      "comment_id": 1088,
+      "created_at": "2026-12-30T02:46:23Z",
+      "type": "release_tag",
+      "status": "accepted",
+      "detail": "tagged release v1.0.0 (automated=true)"
     }
   ]
 }
