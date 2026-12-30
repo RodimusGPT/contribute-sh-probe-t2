@@ -1,0 +1,38 @@
+name: PR Checks
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  pr-checks:
+    name: pr-checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout PR head
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Setup Go 1.24
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.24'
+          cache: false
+
+      - name: Format, vet, build, and test
+        run: |
+          set -euo pipefail
+          UNFMT="$(gofmt -l .)"
+          if [ -n "${UNFMT}" ]; then
+            echo "gofmt required on:" >&2
+            echo "${UNFMT}" >&2
+            exit 1
+          fi
+          go vet ./...
+          go build -o uritemplate ./cmd/uritemplate
+          go test -v -count=1 ./...
