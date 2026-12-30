@@ -1,0 +1,4 @@
+# Pinned immutable OCI image digest for contribute-sh/check-runner (simplified).
+IMAGE_REF=contribute-sh/check-runner@sha256:6bf5412878b5e10348a6ec67c3a26c2c954abb9585f9108edce6afa6bbb8bf79
+DIGEST=sha256:6bf5412878b5e10348a6ec67c3a26c2c954abb9585f9108edce6afa6bbb8bf79
+SCHEMA_VERSION=1.0.0
