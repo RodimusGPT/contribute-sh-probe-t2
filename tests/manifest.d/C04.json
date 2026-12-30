@@ -1,0 +1,1 @@
+{"clause": "C04", "required": true, "cases": ["C04/plus-path", "C04/plus-reserved", "C04/hash-frag", "C04/hash-undef"]}
