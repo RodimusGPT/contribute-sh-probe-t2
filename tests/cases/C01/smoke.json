@@ -1,0 +1,8 @@
+{
+  "args": [
+    "--version"
+  ],
+  "stdin": "",
+  "stdout": "uritemplate 1.0.0\n",
+  "exit": 0
+}

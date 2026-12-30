@@ -1,0 +1,36 @@
+{
+  "shape": [
+    "spec/clauses/**",
+    "tests/manifest.d/**",
+    "tests/cases/**",
+    "tests/fresh/**"
+  ],
+  "build_regression_cases": [
+    "tests/cases/**",
+    "tests/fresh/**"
+  ],
+  "upkeep": [
+    ".github/**",
+    "harness/**",
+    "tools/**",
+    "check-runner.lock",
+    "CLAUDE.md",
+    "AGENTS.md",
+    "GEMINI.md",
+    "COPILOT.md",
+    "LICENSE",
+    "VERSION",
+    "README.md",
+    "go.mod",
+    "go.sum",
+    "version.go",
+    "cmd/**",
+    "pkg/expand/expand.go",
+    "tests/stubs_test.go",
+    ".gitignore"
+  ],
+  "uncounted": [
+    "LICENSE",
+    "go.sum"
+  ]
+}

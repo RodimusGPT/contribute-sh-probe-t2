@@ -1,0 +1,7 @@
+{
+  "command": [
+    "./uritemplate"
+  ],
+  "cases_dir": "tests/cases",
+  "timeout_seconds": 10
+}

@@ -1,0 +1,154 @@
+name: Scope Gate
+
+run-name: "scope pr#${{ github.event.pull_request.number }} sha=${{ github.event.pull_request.head.sha }}"
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, edited]
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: read
+
+jobs:
+  scope:
+    name: scope
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout trusted main only (NEVER PR head code)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Setup Go 1.24
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.24'
+          cache: false
+
+      - name: Verify PR scope against trusted paths.json and G3 check-stubs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          TARGET_REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import base64
+          import json
+          import os
+          import pathlib
+          import re
+          import sys
+          import urllib.request
+
+          repo = os.environ["TARGET_REPO"]
+          pr_num = os.environ["PR_NUMBER"]
+          head_sha = os.environ["HEAD_SHA"]
+          token = os.environ["GITHUB_TOKEN"]
+
+          def gh_get(path: str):
+              req = urllib.request.Request(
+                  f"https://api.github.com/{path}",
+                  headers={
+                      "Authorization": f"Bearer {token}",
+                      "Accept": "application/vnd.github+json",
+                      "X-GitHub-Api-Version": "2022-11-28",
+                  },
+              )
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  return json.loads(resp.read().decode("utf-8"))
+
+          def glob_match(pattern: str, rel: str) -> bool:
+              out = []
+              i = 0
+              while i < len(pattern):
+                  if pattern.startswith("**/", i):
+                      out.append(r"(?:.*/)?")
+                      i += 3
+                  elif pattern.startswith("**", i):
+                      out.append(r".*")
+                      i += 2
+                  elif pattern[i] == "*":
+                      out.append(r"[^/]*")
+                      i += 1
+                  elif pattern[i] == "?":
+                      out.append(r"[^/]")
+                      i += 1
+                  else:
+                      out.append(re.escape(pattern[i]))
+                      i += 1
+              return bool(re.compile("".join(out) + r"\Z").match(rel))
+
+          paths_cfg = json.loads(pathlib.Path("tools/paths.json").read_text(encoding="utf-8"))
+          upkeep_globs = paths_cfg.get("upkeep", [])
+          shape_globs = paths_cfg.get("shape", [])
+
+          pr = gh_get(f"repos/{repo}/pulls/{pr_num}")
+          files = []
+          page = 1
+          while True:
+              chunk = gh_get(f"repos/{repo}/pulls/{pr_num}/files?per_page=100&page={page}")
+              if not chunk:
+                  break
+              files.extend(chunk)
+              if len(chunk) < 100:
+                  break
+              page += 1
+
+          changed = []
+          for entry in files:
+              for key in ("filename", "previous_filename"):
+                  val = (entry.get(key) or "").strip()
+                  if val:
+                      changed.append(val)
+          changed = sorted(set(changed))
+          if not changed:
+              sys.exit("FAIL: PR changes zero files")
+
+          body = pr.get("body") or ""
+          m_kind = re.search(r"(?im)^[ \t]*Kind[ \t]*:[ \t]*(shape|build|upkeep)[ \t]*$", body)
+          pr_kind = m_kind.group(1).lower() if m_kind else "build"
+
+          violations = []
+          for rel in changed:
+              if rel.startswith("/") or ".." in rel.split("/") or "\\" in rel:
+                  violations.append(f"unsafe path: {rel}")
+                  continue
+              if any(glob_match(p, rel) for p in upkeep_globs):
+                  violations.append(f"protected path forbidden on {pr_kind} PR: {rel}")
+                  continue
+              if pr_kind == "shape":
+                  if not any(glob_match(p, rel) for p in shape_globs):
+                      violations.append(f"non-shape path forbidden on shape PR: {rel}")
+              elif pr_kind == "build":
+                  if rel.startswith("spec/") or rel.startswith("tests/manifest.d/"):
+                      violations.append(f"spec/manifest path forbidden on build PR: {rel}")
+
+          # G3 check on any PR-changed *_test.go fetched strictly via API (never checked out!)
+          for entry in files:
+              name = (entry.get("filename") or "").strip()
+              if entry.get("status") == "removed" or not name.endswith("_test.go"):
+                  continue
+              payload = gh_get(f"repos/{repo}/contents/{name}?ref={head_sha}")
+              raw = base64.b64decode(payload.get("content", "")).decode("utf-8", errors="replace")
+              code = "\n".join(ln.split("//", 1)[0] for ln in raw.splitlines())
+              if re.search(r"\bErrNotImplemented\b", code):
+                  violations.append(f"G3 violation: runtime ErrNotImplemented forbidden in {name}")
+
+          if violations:
+              for v in violations:
+                  print(f"SCOPE_FAIL: {v}", file=sys.stderr)
+              sys.exit(1)
+
+          print(f"SCOPE_PASS: kind={pr_kind} files={changed}")
+          PY
+
+      - name: Run go vet on trusted main
+        run: |
+          set -euo pipefail
+          go vet ./...
