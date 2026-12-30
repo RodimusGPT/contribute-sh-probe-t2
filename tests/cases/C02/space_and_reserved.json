@@ -1,0 +1,1 @@
+{"args": ["{q}", "q=hello world"], "stdin": "", "stdout": "hello%20world\n", "exit": 0}
