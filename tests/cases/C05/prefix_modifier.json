@@ -1,0 +1,1 @@
+{"args": ["./uritemplate", "{var:3}"], "stdin": "", "stdout": "", "exit": 1}
