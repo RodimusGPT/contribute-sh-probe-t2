@@ -1,0 +1,9 @@
+{
+  "args": [
+    "{name}",
+    "name=hello"
+  ],
+  "stdin": "",
+  "stdout": "hello\n",
+  "exit": 0
+}
