@@ -1,0 +1,9 @@
+{
+  "args": [
+    "{+path}",
+    "path=/foo/bar"
+  ],
+  "stdin": "",
+  "stdout": "/foo/bar\n",
+  "exit": 0
+}
